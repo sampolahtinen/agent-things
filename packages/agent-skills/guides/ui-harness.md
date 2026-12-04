@@ -50,7 +50,7 @@ Build reusable components and views in Storybook before application integration.
 Bring rendered screenshots for each changed view and its relevant states to review.
 ```
 
-Put the pointer where route work as well as component work encounters it. If you add an edit hook, match every relevant UI directory and the actual edit tools your agent uses. Exercise the hook with a route edit. A configured hook is not evidence that it runs.
+Put the pointer where route work as well as component work encounters it. The [ui-nudge hook](../hooks/README.md) does this for Claude Code. If you add an edit hook, match every relevant UI directory and the actual edit tools your agent uses. Exercise the hook with a route edit. A configured hook is not evidence that it runs.
 
 ## 3. Add enforcement to match the rules
 
@@ -74,4 +74,4 @@ For a reference-driven change, ask for design-to-code. For route comparisons, as
 
 The original files referenced a particular monorepo, internal routes, component names, test accounts, preview infrastructure, commands, and migration progress. Those details have been replaced with project discovery and explicit setup steps. The comparison workflow, Storybook-first order, design ownership, and screenshot review standard remain.
 
-This is the reusable instruction layer of the original harness. The project's custom lint implementation, hook configuration, internal screenshots, and application code are not included.
+This is the reusable instruction layer of the original harness. The project's custom lint implementation, internal screenshots, and application code are not included. The edit hook is included as [ui-nudge](../hooks/README.md).

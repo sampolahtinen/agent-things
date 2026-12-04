@@ -17,3 +17,7 @@ These are instructions and reference documents. The guide explains which project
 - [write-ui](skills/write-ui/SKILL.md): build and verify UI with the project's design system and Storybook.
 - [design-to-code](skills/design-to-code/SKILL.md): translate a visual reference into production components.
 - [screenshot-routes](skills/screenshot-routes/SKILL.md): capture affected views and states for visual review.
+
+## Hooks
+
+- [ui-nudge](hooks/README.md): a `PostToolUse` hook that tells the agent to load write-ui the first time it edits a UI file in a session.
